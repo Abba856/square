@@ -1,0 +1,93 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    background-color: blueviolet;
+}
+
+.app{
+    padding: 5px;
+    margin: 5px;
+}
+
+.header{
+    background: #000;
+    color: blueviolet;
+    border-radius: 5px 5px 0 0;
+    text-align: center;
+}
+
+h1{
+    font-size: 50px;
+}
+
+p{
+    font-size: 25px;
+}
+
+.board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    perspective: 1000px;
+}
+
+.cube{
+    position: relative;
+    width: 150px;
+    height: 150px;
+    transform-style: preserve-3d;
+    transform: rotateX(0deg) rotateY(0deg);
+    animation: rotate 15s infinite linear;
+    color: white;
+}
+
+.side{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: black;
+    border: 2px solid white;
+}
+
+.front{ transform: translateZ(100px);
+
+ }
+.back{ transform: rotateY(180deg) translateZ(100px);
+
+ }
+.right{ transform: rotateY(90deg) translateZ(100px);
+
+ }
+.left{ transform: rotateY(-90deg) translateZ(100px);
+
+ }
+.top{ transform: rotateX(90deg) translateZ(100px);
+
+ }
+.bottom{ transform: rotateX(-90deg) translateZ(100px);
+
+ }
+
+.footer{
+    justify-content: center;
+    align-items: center;
+}
+
+.code{
+    padding: 1%;
+    margin: 1%;
+}
+
+progress{
+    width: 250px;
+    height: 20px;
+}
+
+@keyframes rotate {
+    from{ transform: rotateX(0) rotateY(0); }
+    to{ transform: rotateX(360deg) rotateY(360deg); }
+}
